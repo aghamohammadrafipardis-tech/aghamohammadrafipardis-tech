@@ -1,47 +1,41 @@
-<h1 align="center">Hi there, I'm Pardis Aghamohammadrafi👋</h1>
-<h3 align="center">🚀 Python Developer | Exploring the Frontiers of Machine Learning</h3>
+# Hi, I’m Pardis Aghamohammadrafi 👋
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=aghamohammadrafipardis-tech&label=Profile%20views&color=0e75b6&style=flat" alt="aghamohammadrafipardis-tech" />
-</p>
+**Computer Engineering Student · Python & Machine Learning**
+Azad University, Khorasgan Campus · Isfahan, Iran
 
----
+[Portfolio](https://aghamohammadrafipardis-tech.github.io/pardis-site/) · [LinkedIn](https://www.linkedin.com/in/pardis-aghamohammadrafi) · [Kaggle](https://www.kaggle.com/pardisrafi) · [Quera](https://quera.org/profile/br8bwt) · [Email](mailto:aghamohammadrafipardis@gmail.com)
 
-### 👨‍💻 About Me
-- 🎓 Computer Engineering student.
-- 🛠️ Building projects with Python to master the language.
-- 🌱 I’m currently learning **Machine Learning** and **Git/GitHub** for better project management.
-- 💬 Ask me about **Python** and **CLI applications**.
-- 📫 How to reach me: Let's connect on LinkedIn!
-- 📍 Based in Isfahan, Iran
+## 📌 About Me
 
-### 🌐 Connect with me
-<p align="left">
-  <!-- LinkedIn -->
-  <a href="https://www.linkedin.com/in/pardis-aghamohammadrafi" target="blank" style="margin-right: 20px;">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Pardis Aghamohammadrafi LinkedIn" height="30" width="40" />
-  </a>
-  
-  <!-- Email -->
-  <a href="mailto:aghamohammadrafipardis@gmail.com" target="blank">
-    <img align="center" src="https://img.icons8.com/color/48/000000/gmail--v1.png" alt="Email" height="30" width="40" />
-  </a>
-</p>
+I build projects with Python and work through machine learning step by step, from data cleaning and exploratory analysis to model tuning and evaluation. My long-term goal is **medical computer vision** and graduate study in artificial intelligence.
 
-### 🛠️ Tech Stack & Tools
-<p align="center">
-  <!-- Python, Git, GitHub, Jupyter (Modern flat style) -->
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,git,github,cs" alt="Tech Stack" />
-  </a>
-  <br><br>
-  <!-- Data Science & ML Libraries (Official logos and colors) -->
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-learn" />
-</p>
+## 🤖 Selected Projects
 
+| Project | What it does | Tools |
+|---|---|---|
+| [Used Car Price Prediction](https://github.com/aghamohammadrafipardis-tech/car-price-prediction) | Compares linear, Ridge and polynomial regression (R² = 0.9615) | scikit-learn, Pandas |
+| [Heart Disease Classification](https://github.com/aghamohammadrafipardis-tech/heart-disease-classification) | Compares classical classifiers on clinical data | scikit-learn, Jupyter |
+| [House Price Prediction](https://github.com/aghamohammadrafipardis-tech/house-price) | Cleans housing data and compares regression models | Pandas, scikit-learn |
+| [Personal Library Manager](https://github.com/aghamohammadrafipardis-tech/personal-library-manager) | Desktop app for managing books (team project) | C#, Windows Forms |
+| [Portfolio Website](https://github.com/aghamohammadrafipardis-tech/pardis-site) | Bilingual personal website | HTML, CSS, JavaScript |
+
+## 🛠 Skills
+
+- **Languages:** Python, C#
+- **Data & ML:** NumPy, Pandas, Matplotlib, Seaborn, scikit-learn
+- **Methods:** EDA, feature engineering, regression, classification, cross-validation, GridSearchCV
+- **Tools:** Git, GitHub, Jupyter, VS Code, Visual Studio
+
+![Tech stack](https://skillicons.dev/icons?i=py,sklearn,cs,dotnet,git,github,vscode,visualstudio)
+
+## 🎓 Certificates
+
+- [Supervised Machine Learning](https://coursera.org/verify/VID4HINT579H) · Coursera
+- [Intro to Machine Learning](https://www.kaggle.com/learn/certification/pardisrafi/intro-to-machine-learning) · Kaggle
+- [Data Cleaning](https://www.kaggle.com/learn/certification/pardisrafi/data-cleaning) · Kaggle
+- [Pandas](https://www.kaggle.com/learn/certification/pardisrafi/pandas) · Kaggle
+- [Python](https://www.kaggle.com/learn/certification/pardisrafi/python) · Kaggle
+- [Git & GitHub](https://faradars.org/verify/25E6AEF2) · Faradars
 
 ### 📊 GitHub Overview
 
