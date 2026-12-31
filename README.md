@@ -3,11 +3,20 @@
 **Computer Engineering Student · Python & Machine Learning**
 Azad University, Khorasgan Campus · Isfahan, Iran
 
-[Portfolio](https://aghamohammadrafipardis-tech.github.io/pardis-site/) · [LinkedIn](https://www.linkedin.com/in/pardis-aghamohammadrafi) · [Kaggle](https://www.kaggle.com/pardisrafi) · [Quera](https://quera.org/profile/br8bwt) · [Email](mailto:aghamohammadrafipardis@gmail.com)
 
-## 📌 About Me
+## 👩‍💻 About Me
 
-I build projects with Python and work through machine learning step by step, from data cleaning and exploratory analysis to model tuning and evaluation. My long-term goal is **medical computer vision** and graduate study in artificial intelligence.
+Hi, I'm **Pardis Aghamohammadrafi**, a Computer Engineering undergraduate at Azad University (Khorasgan Branch) in Isfahan, Iran.
+
+My goal is to become a **Medical Computer Vision Researcher and Engineer**. I'm drawn to the point where artificial intelligence meets healthcare, and I want to build models that help make sense of medical data and images.
+
+I mainly work with **Python**, using NumPy, Pandas, Matplotlib, Seaborn and scikit-learn. I'm currently strengthening my machine learning foundations through courses, books and hands-on projects, including regression and classification problems such as price prediction and disease prediction.
+
+Beyond machine learning, I have built projects in C# and Python, such as a personal library manager and a command-line expense manager. I believe the best way to learn is to build, document and keep improving.
+
+- 🔭 Currently working on: machine learning classification projects
+- 🌱 Currently learning: Machine Learning, on the way to Computer Vision
+- 🎯 Future plan: a Master's degree in Artificial Intelligence
 
 ## 🤖 Selected Projects
 
@@ -45,5 +54,16 @@ I build projects with Python and work through machine learning step by step, fro
 </p>
 
 <p align="center"> 
+
+  ## 📫 Contact
+
+<p align="center">
+  <a href="https://aghamohammadrafipardis-tech.github.io/pardis-site/"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT%20SITE-6E40C9?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=555555" alt="Portfolio"></a>
+  <a href="mailto:aghamohammadrafipardis@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SEND%20MESSAGE-D14836?style=for-the-badge&logo=gmail&logoColor=D14836&labelColor=555555" alt="Email"></a>
+  <br>
+  <a href="https://www.linkedin.com/in/pardis-aghamohammadrafi"><img src="https://img.shields.io/badge/LINKEDIN-MY%20PROFILE-0077B5?style=for-the-badge&labelColor=555555" alt="LinkedIn"></a>
+  <a href="https://www.kaggle.com/pardisrafi"><img src="https://img.shields.io/badge/KAGGLE-MY%20PROFILE-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white&labelColor=555555" alt="Kaggle"></a>
+  <a href="https://quera.org/profile/br8bwt"><img src="https://img.shields.io/badge/QUERA-MY%20PROFILE-2EA44F?style=for-the-badge&labelColor=555555" alt="Quera"></a>
+</p>
   <i>Thanks for visiting my profile! ⭐</i> 
 </p>
