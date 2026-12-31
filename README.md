@@ -55,7 +55,7 @@ Beyond machine learning, I have built projects in C# and Python, such as a perso
 
 <p align="center"> 
 
-  ## 📫 Contact
+## 📫 Contact
 
 <p align="center">
   <a href="https://aghamohammadrafipardis-tech.github.io/pardis-site/"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT%20SITE-6E40C9?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=555555" alt="Portfolio"></a>
@@ -65,5 +65,7 @@ Beyond machine learning, I have built projects in C# and Python, such as a perso
   <a href="https://www.kaggle.com/pardisrafi"><img src="https://img.shields.io/badge/KAGGLE-MY%20PROFILE-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white&labelColor=555555" alt="Kaggle"></a>
   <a href="https://quera.org/profile/br8bwt"><img src="https://img.shields.io/badge/QUERA-MY%20PROFILE-2EA44F?style=for-the-badge&labelColor=555555" alt="Quera"></a>
 </p>
-  <i>Thanks for visiting my profile! ⭐</i> 
+
+<p align="center">
+  <i>Thanks for visiting my profile! ⭐</i>
 </p>
