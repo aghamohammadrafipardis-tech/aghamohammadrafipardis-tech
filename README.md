@@ -24,6 +24,7 @@ Beyond machine learning, I have built projects in C# and Python, such as a perso
 |---|---|---|
 | [Used Car Price Prediction](https://github.com/aghamohammadrafipardis-tech/car-price-prediction) | Compares linear, Ridge and polynomial regression (R² = 0.9615) | scikit-learn, Pandas |
 | [Heart Disease Classification](https://github.com/aghamohammadrafipardis-tech/heart-disease-classification) | Compares classical classifiers on clinical data | scikit-learn, Jupyter |
+| [Diabetes Prediction](https://github.com/aghamohammadrafipardis-tech/diabetes_prediction) | Predicts diabetes using healthcare data analysis, SMOTENC and classification models | Python, Pandas, scikit-learn, imbalanced-learn |
 | [House Price Prediction](https://github.com/aghamohammadrafipardis-tech/house-price) | Cleans housing data and compares regression models | Pandas, scikit-learn |
 | [Personal Library Manager](https://github.com/aghamohammadrafipardis-tech/personal-library-manager) | Desktop app for managing books (team project) | C#, Windows Forms |
 | [Portfolio Website](https://github.com/aghamohammadrafipardis-tech/pardis-site) | Bilingual personal website | HTML, CSS, JavaScript |
